@@ -16,7 +16,11 @@ npm run dev
 
 Server: http://localhost:3001 — Client: http://localhost:5173
 
-Demo account is seeded: `demo@runway.app` / `demo1234`.
+Demo account is seeded on first run: `demo@runway.app` / `demo1234`.
+
+The runway number on the home dashboard recalculates on every relevant API
+response — adding a client, marking an invoice paid, or updating your bank
+balance immediately changes the number you see.
 
 ## Layout
 ```
